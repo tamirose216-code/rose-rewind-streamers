@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#070914" />
+  <title>See your private vs public stats · Rose Rewind for Streamers</title>
+  <meta name="description" content="Rose Rewind for Streamers — see your private vs public stats. Your own music stats dashboard for streamers, with more Twitch widgets coming soon." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Raleway:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="streamers.css" />
+</head>
+<body>
+  <div class="orb orb-a" aria-hidden="true"></div>
+  <div class="orb orb-b" aria-hidden="true"></div>
+  <div class="orb orb-c" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Rose Rewind for Streamers home">
+        <span class="brand-mark" aria-hidden="true">♪</span>
+        <span class="brand-text">Rose Rewind <span class="brand-pill">For Streamers</span></span>
+      </a>
+      <nav class="nav" aria-label="Page sections">
+        <a href="#private-vs-public">Private vs Public</a>
+        <a href="#what-you-get">What You Get</a>
+        <a href="#widgets">Widgets</a>
+        <a class="nav-cta" href="mailto:tamirosetalks@proton.me?subject=Rose%20Rewind%20for%20Streamers">Contact Tami</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> For streamers</div>
+        <h1 id="hero-title">See your <span class="grad">private vs public stats</span></h1>
+        <p class="hero-lead">Your own Rose Rewind: keep the full picture private on your PC, and share a clean public snapshot with your viewers. Track every song you listen to — on stream and off.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#private-vs-public">See your private vs public stats <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="#widgets">Widgets coming soon</a>
+        </div>
+        <p class="hero-note">The same tracker behind <a href="https://tamirose216-code.github.io/rose-rewind/" target="_blank" rel="noopener">TamiRoseTalks Rewind</a> — made for your stream next.</p>
+        <ul class="hero-points" aria-label="Highlights">
+          <li><span aria-hidden="true">✓</span> Private dashboard on your computer</li>
+          <li><span aria-hidden="true">✓</span> Public snapshot for your viewers</li>
+          <li><span aria-hidden="true">✓</span> On-stream &amp; off-stream tabs</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual" aria-label="Preview of private dashboard and public snapshot">
+        <div class="preview-glow" aria-hidden="true"></div>
+
+        <article class="preview-card private-card">
+          <div class="preview-top">
+            <span class="preview-tag private-tag"><span aria-hidden="true">●</span> Private dashboard</span>
+            <span class="preview-lock" aria-label="Only you see this">Only you</span>
+          </div>
+          <div class="preview-tabs" aria-hidden="true">
+            <span class="ptab active">On Stream</span>
+            <span class="ptab">Off Stream</span>
+            <span class="ptab">All Plays</span>
+          </div>
+          <div class="preview-rows">
+            <div class="prow prow-hot">
+              <span class="pbadge">♪</span>
+              <span class="pinfo"><strong>Neon Nights</strong><small>Your top song · 42 plays</small></span>
+              <span class="pnum">42</span>
+            </div>
+            <div class="prow prow-violet">
+              <span class="pbadge">★</span>
+              <span class="pinfo"><strong>Your Top Artist</strong><small>24 plays</small></span>
+              <span class="pnum">24</span>
+            </div>
+            <div class="prow prow-cyan">
+              <span class="pinfo"><span class="plabel">Songs Played</span></span>
+              <span class="pnum">1,284</span>
+            </div>
+            <div class="prow prow-pink">
+              <span class="pinfo"><span class="plabel">Minutes Played</span></span>
+              <span class="pnum">4,310</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="preview-card public-card">
+          <div class="preview-top">
+            <span class="preview-tag public-tag"><span aria-hidden="true">◉</span> Public snapshot</span>
+            <span class="preview-share">For viewers</span>
+          </div>
+          <p class="public-sub">The highlights your viewers see — no personal listening history.</p>
+          <div class="public-rows">
+            <div class="public-row"><span>Top song</span><strong>Neon Nights</strong></div>
+            <div class="public-row"><span>Songs played</span><strong>1,284</strong></div>
+            <div class="public-row"><span>Minutes played</span><strong>4,310</strong></div>
+            <div class="public-row"><span>Artists played</span><strong>97</strong></div>
+          </div>
+        </article>
+
+        <div class="preview-chip chip-private"><span aria-hidden="true">🔒</span> Yours privately</div>
+        <div class="preview-chip chip-public"><span aria-hidden="true">↗</span> Share with viewers</div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="private-vs-public" aria-labelledby="pvp-title">
+      <div class="section-head">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> Private vs public</div>
+        <h2 id="pvp-title">Your stats, <span class="grad">two ways</span></h2>
+        <p>One tracker fills both sides automatically, so you always know what's yours and what your viewers see.</p>
+      </div>
+
+      <div class="compare-grid">
+        <article class="compare-card private-compare">
+          <div class="compare-head">
+            <div class="compare-icon" aria-hidden="true">🔒</div>
+            <div>
+              <h3>Private dashboard</h3>
+              <span class="compare-badge">Only you</span>
+            </div>
+          </div>
+          <p class="compare-lead">The full Rose Rewind lives on your own computer at <code>localhost</code> — not on a public website.</p>
+          <ul class="check-list">
+            <li>Complete listening history and recent plays</li>
+            <li>On Stream, Off Stream and All Plays tabs</li>
+            <li>PC vs Mobile breakdown</li>
+            <li>Spotify Premium page (when connected)</li>
+            <li>Theme Studio and Fireworks Studio</li>
+          </ul>
+          <div class="compare-foot">Your data stays local. Nothing is shared with OBS or Twitch.</div>
+        </article>
+
+        <article class="compare-card public-compare">
+          <div class="compare-head">
+            <div class="compare-icon" aria-hidden="true">◉</div>
+            <div>
+              <h3>Public snapshot</h3>
+              <span class="compare-badge public">For your viewers</span>
+            </div>
+          </div>
+          <p class="compare-lead">A read-only page with your headline listening stats, ready to drop in chat or link from your channel.</p>
+          <ul class="check-list">
+            <li>Top song, top artist, songs, minutes and artists</li>
+            <li>Clean, mobile-friendly layout</li>
+            <li>Updates from your tracker automatically</li>
+            <li>Installable as a phone app (PWA)</li>
+            <li>Safe to share with friends and viewers</li>
+          </ul>
+          <div class="compare-foot">Show off your music taste without opening up your whole dashboard.</div>
+        </article>
+      </div>
+
+      <div class="center-cta">
+        <a class="btn btn-primary" href="#widgets">Want this for your stream? <span aria-hidden="true">→</span></a>
+        <span class="center-cta-note">Widgets and pricing are coming soon — <a href="mailto:tamirosetalks@proton.me?subject=Rose%20Rewind%20for%20Streamers">email Tami</a> to hear first.</span>
+      </div>
+    </section>
+
+    <section class="section wrap" id="what-you-get" aria-labelledby="what-title">
+      <div class="section-head">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> What you get</div>
+        <h2 id="what-title">Built for <span class="grad">your stream</span></h2>
+        <p>Everything your own Rose Rewind can do, from the first song to the 1,000th milestone.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="feature-icon pink" aria-hidden="true">♪</div>
+          <h3>Apple Music tracking</h3>
+          <p>Sees what's playing in Apple Music on your PC — browser or desktop app — and builds your history automatically.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon cyan" aria-hidden="true">◐</div>
+          <h3>On stream vs off stream</h3>
+          <p>Separates what you played while live from what you listen to on your own time.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon violet" aria-hidden="true">▣</div>
+          <h3>PC vs Mobile stats</h3>
+          <p>Compare your computer plays with iPhone and Android listens sent in through ListenBrainz.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon blue" aria-hidden="true">◉</div>
+          <h3>Spotify Premium page</h3>
+          <p>Optional cyan page for your Spotify top tracks, top artists and recent plays.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon teal" aria-hidden="true">✦</div>
+          <h3>Theme + Fireworks Studio</h3>
+          <p>Make your site yours with color themes, and build custom 100th / 1,000th milestone fireworks shows.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon magenta" aria-hidden="true">▶</div>
+          <h3>OBS overlay card</h3>
+          <p>A compact Rose Rewind card for your scene so viewers can see what you're listening to.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section wrap" id="widgets" aria-labelledby="widgets-title">
+      <div class="widgets-panel">
+        <div class="widgets-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> Coming soon</div>
+          <h2 id="widgets-title">More streamer widgets <span class="grad">on the way</span></h2>
+          <p>Rose Rewind is just the beginning. Tami is getting a full pack of Twitch widgets ready to sell for streamers — think alerts, goals, credits, timers, overlays and more, all finished with that neon Rose Rewind look.</p>
+          <div class="widget-tags" aria-label="Planned widgets">
+            <span>Alerts</span>
+            <span>Follower Goals</span>
+            <span>Stream Credits</span>
+            <span>Timers</span>
+            <span>OBS Overlays</span>
+            <span>Music Stats</span>
+          </div>
+          <div class="widgets-actions">
+            <a class="btn btn-primary" href="mailto:tamirosetalks@proton.me?subject=Rose%20Rewind%20widgets">Ask about widgets <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="https://www.twitch.tv/tamirosetalks" target="_blank" rel="noopener">Watch on Twitch</a>
+          </div>
+          <p class="widgets-note">No prices or checkout yet — widgets will go on sale later. Email Tami if you want to be notified when they're ready.</p>
+        </div>
+        <div class="widgets-art" aria-hidden="true">
+          <div class="wa-card wa-1"><span>★</span><strong>Follower Goal</strong><small>87 / 100</small></div>
+          <div class="wa-card wa-2"><span>♪</span><strong>Rose Rewind</strong><small>Now playing: Neon Nights</small></div>
+          <div class="wa-card wa-3"><span>✦</span><strong>Alerts</strong><small>New follower!</small></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark small" aria-hidden="true">♪</span>
+        <div>
+          <strong>Rose Rewind <span class="grad">For Streamers</span></strong>
+          <span>See your private vs public stats.</span>
+        </div>
+      </div>
+      <nav class="footer-links" aria-label="Footer links">
+        <a href="https://tamirose216-code.github.io/rose-rewind/" target="_blank" rel="noopener">Tami's live Rose Rewind</a>
+        <a href="https://www.twitch.tv/tamirosetalks" target="_blank" rel="noopener">Twitch</a>
+        <a href="mailto:tamirosetalks@proton.me?subject=Rose%20Rewind%20for%20Streamers">tamirosetalks@proton.me</a>
+      </nav>
+    </div>
+    <div class="wrap footer-bottom">Made by TamiRoseTalks · Streamer widgets and pricing coming soon.</div>
+  </footer>
+</body>
+</html>
