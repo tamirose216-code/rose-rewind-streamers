@@ -429,7 +429,7 @@ p { margin: 0; }
   .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 720px) {
-  .wrap { width: min(100% - 28px, 1120px); }
+  .wrap { width: min(calc(100% - 28px), 1120px); }
   .header-inner { flex-direction: column; align-items: stretch; gap: 8px; padding: 10px 0; }
   .brand { justify-content: center; }
   .nav { justify-content: center; gap: 2px; }
