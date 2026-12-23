@@ -12,7 +12,7 @@
   --cyan-soft: #a9f3ff;
   --teal: #4fffd0;
   --blue: #6e8bff;
-  --text: #e4efff;
+  --text: #a9d8ff;
   --muted: #a9c1e8;
   --dim: #7f9bc7;
   --border: rgba(98, 180, 255, 0.30);
@@ -71,7 +71,7 @@ a { color: var(--cyan-soft); }
   color: var(--on-accent);
   font-family: 'Montserrat', sans-serif;
   font-size: 20px; font-weight: 900;
-  box-shadow: 0 8px 22px rgba(255, 62, 165, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  box-shadow: 0 8px 22px rgba(255, 62, 165, 0.34), inset 0 1px 0 rgba(169, 243, 255, 0.35);
 }
 .brand-mark.small { width: 34px; height: 34px; flex-basis: 34px; font-size: 18px; border-radius: 11px; }
 .brand-text { font-family: 'Montserrat', sans-serif; font-size: 15px; font-weight: 900; letter-spacing: -0.01em; display: inline-flex; align-items: center; gap: 9px; flex-wrap: wrap; }
@@ -107,10 +107,10 @@ a { color: var(--cyan-soft); }
   margin-left: 5px;
   border: 1px solid rgba(125, 211, 252, 0.72);
   background: linear-gradient(135deg, #1e56b8, #2563eb 55%, #0ea5e9);
-  color: #f4f9ff;
+  color: #a9f3ff;
   box-shadow: 0 8px 22px rgba(37, 99, 235, 0.40);
 }
-.nav .nav-cta:hover { background: linear-gradient(135deg, #2563eb, #3b82f6 55%, #38bdf8); color: #ffffff; filter: brightness(1.06); }
+.nav .nav-cta:hover { background: linear-gradient(135deg, #2563eb, #3b82f6 55%, #38bdf8); color: #4fffd0; filter: brightness(1.06); }
 
 /* Shared type */
 .grad {
@@ -148,7 +148,7 @@ p { margin: 0; }
 .btn-primary {
   border-color: rgba(125, 211, 252, 0.72);
   background: linear-gradient(135deg, #1e56b8, #2563eb 55%, #0ea5e9);
-  color: #f4f9ff;
+  color: #a9f3ff;
   box-shadow: 0 14px 34px rgba(37, 99, 235, 0.42);
 }
 .btn-primary:hover { filter: brightness(1.08); box-shadow: 0 18px 42px rgba(37, 99, 235, 0.52); }
@@ -356,7 +356,7 @@ p { margin: 0; }
   border-radius: 12px;
   font-size: 18px; font-weight: 900;
   color: var(--on-accent);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  box-shadow: inset 0 1px 0 rgba(169, 243, 255, 0.30);
 }
 .feature-icon.pink { background: linear-gradient(135deg, #ff8bd4, #ff3ea5); }
 .feature-icon.cyan { background: linear-gradient(135deg, #a9f3ff, #62ecff); }
@@ -405,7 +405,7 @@ p { margin: 0; }
   --royal-blue: #2d7ff9;
   --royal-sky: #7dd3fc;
   --royal-deep: #071c40;
-  --royal-ink: #f4f9ff;
+  --royal-ink: #a9f3ff;
   overflow: hidden;
   padding: 27px 24px 24px;
   border-radius: 28px;
@@ -437,7 +437,7 @@ p { margin: 0; }
 }
 .royalty-badge svg { width: 15px; height: 15px; display: block; color: #ffb3ec; }
 .royalty-heading h3 {
-  background: linear-gradient(100deg, #f4f9ff 0%, #9bd8ff 34%, #7aa7ff 68%, #ff9de8 100%);
+  background: linear-gradient(100deg, #a9f3ff 0%, #7dd3fc 34%, #7aa7ff 68%, #ff9de8 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -456,8 +456,8 @@ p { margin: 0; }
   border-color: rgba(125, 211, 252, 0.74);
   box-shadow: 0 18px 44px rgba(2, 12, 34, 0.42), 0 0 30px rgba(45, 127, 249, 0.24);
 }
-.royalty-card .feature-icon { box-shadow: 0 0 18px rgba(45, 127, 249, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.35); }
-.royalty-card h3 { color: #eaf4ff; }
+.royalty-card .feature-icon { box-shadow: 0 0 18px rgba(45, 127, 249, 0.24), inset 0 1px 0 rgba(169, 243, 255, 0.30); }
+.royalty-card h3 { color: #a9f3ff; }
 .royal-rose-badge {
   position: absolute;
   top: 14px;
@@ -498,7 +498,7 @@ p { margin: 0; }
   box-shadow: 0 30px 80px rgba(2, 12, 34, 0.48), 0 0 70px rgba(255, 62, 165, 0.12);
 }
 .widgets-copy h2 { margin-top: 7px; }
-.widgets-copy > p { color: var(--text); font-size: 15.5px; line-height: 1.6; max-width: 590px; }
+.widgets-copy > p { color: var(--cyan-soft); font-size: 15.5px; line-height: 1.6; max-width: 590px; }
 .widget-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 20px; }
 .widget-tags span {
   padding: 6px 11px;
@@ -587,7 +587,7 @@ p { margin: 0; }
   border-radius: 16px;
   border: 1px solid rgba(125, 211, 252, 0.45);
   background: linear-gradient(135deg, rgba(30, 86, 184, 0.34), rgba(14, 58, 122, 0.26));
-  color: #dbeafe;
+  color: #a9c9ff;
   font-size: 13px;
   line-height: 1.55;
   font-weight: 600;
