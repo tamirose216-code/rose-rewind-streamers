@@ -75,6 +75,7 @@ a { color: var(--cyan-soft); }
 }
 .brand-mark.small { width: 34px; height: 34px; flex-basis: 34px; font-size: 18px; border-radius: 11px; }
 .brand-text { font-family: 'Montserrat', sans-serif; font-size: 15px; font-weight: 900; letter-spacing: -0.01em; display: inline-flex; align-items: center; gap: 9px; flex-wrap: wrap; }
+.brand-wrap { display: inline-flex; align-items: center; gap: 9px; flex-wrap: wrap; }
 .brand-pill {
   padding: 3px 9px;
   border-radius: 999px;
@@ -82,6 +83,14 @@ a { color: var(--cyan-soft); }
   background: rgba(98, 236, 255, 0.10);
   color: var(--cyan-soft);
   font-size: 9.5px; font-weight: 900; letter-spacing: 0.13em; text-transform: uppercase;
+  text-decoration: none;
+  transition: background 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+}
+.brand-pill:hover, .brand-pill:focus-visible {
+  border-color: rgba(98, 236, 255, 0.85);
+  background: rgba(98, 236, 255, 0.22);
+  box-shadow: 0 0 0 3px rgba(98, 236, 255, 0.12);
+  outline: none;
 }
 .nav { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
 .nav a {
@@ -545,6 +554,7 @@ p { margin: 0; }
 @media (max-width: 720px) {
   .wrap { width: min(calc(100% - 28px), 1120px); }
   .header-inner { flex-direction: column; align-items: stretch; gap: 8px; padding: 10px 0; }
+  .brand-wrap { justify-content: center; }
   .brand { justify-content: center; }
   .nav { justify-content: center; gap: 2px; }
   .nav a { padding: 7px 9px; font-size: 10.5px; }
