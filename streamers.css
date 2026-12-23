@@ -541,6 +541,8 @@ p { margin: 0; }
 .footer-links a { color: var(--muted); font-size: 12.5px; font-weight: 700; text-decoration: none; }
 .footer-links a:hover { color: var(--cyan-soft); text-decoration: underline; }
 .footer-bottom { padding: 0 0 22px; color: var(--dim); font-size: 11.5px; }
+.footer-bottom a { color: var(--cyan-soft); font-weight: 800; text-decoration: none; }
+.footer-bottom a:hover { text-decoration: underline; }
 
 @media (max-width: 940px) {
   .hero { grid-template-columns: 1fr; gap: 20px; }
