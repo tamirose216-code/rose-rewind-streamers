@@ -358,6 +358,112 @@ p { margin: 0; }
 .feature-card h3 { font-size: 16px; margin-bottom: 7px; }
 .feature-card p { color: var(--muted); font-size: 13.5px; line-height: 1.52; }
 
+/* Core vs Royalty feature tiers */
+.feature-tier { position: relative; }
+.feature-tier + .feature-tier { margin-top: 24px; }
+.tier-heading { margin-bottom: 16px; }
+.tier-heading h3 {
+  margin: 9px 0 5px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: clamp(22px, 2.3vw, 29px);
+  font-weight: 900;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  color: var(--cyan-soft);
+}
+.tier-heading p { max-width: 700px; color: var(--muted); font-size: 14px; line-height: 1.55; }
+.tier-badge,
+.royalty-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 13px;
+  border-radius: 999px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.core-badge {
+  border: 1px solid rgba(98, 236, 255, 0.42);
+  background: rgba(98, 236, 255, 0.10);
+  color: var(--cyan-soft);
+}
+.core-tier .feature-card { background: var(--panel-2); }
+
+.royalty-tier {
+  --royal-gold: #ffd35c;
+  --royal-gold-soft: #ffe8a8;
+  --royal-ink: #2a1708;
+  overflow: hidden;
+  padding: 27px 24px 24px;
+  border-radius: 28px;
+  border: 1px solid rgba(255, 211, 92, 0.44);
+  background:
+    radial-gradient(70% 100% at 0% 0%, rgba(255, 211, 92, 0.15), transparent 55%),
+    radial-gradient(62% 100% at 100% 100%, rgba(255, 62, 165, 0.20), transparent 58%),
+    linear-gradient(145deg, rgba(27, 16, 46, 0.96), rgba(11, 12, 34, 0.96));
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.36), 0 0 48px rgba(255, 211, 92, 0.10);
+}
+.royalty-glow {
+  position: absolute;
+  top: -170px;
+  right: -100px;
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  background: var(--royal-gold);
+  filter: blur(95px);
+  opacity: 0.16;
+  pointer-events: none;
+}
+.royalty-heading { position: relative; z-index: 1; }
+.royalty-badge {
+  border: 1px solid rgba(255, 232, 168, 0.78);
+  background: linear-gradient(135deg, var(--royal-gold-soft), var(--royal-gold) 55%, #ff9de8);
+  color: var(--royal-ink);
+  box-shadow: 0 8px 22px rgba(255, 211, 92, 0.28);
+}
+.royalty-badge svg { width: 14px; height: 14px; display: block; }
+.royalty-heading h3 {
+  background: linear-gradient(100deg, #fff4d2 0%, var(--royal-gold) 34%, #ff9de8 72%, #a9f3ff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  filter: drop-shadow(0 0 18px rgba(255, 211, 92, 0.18));
+}
+.royalty-grid { position: relative; z-index: 1; }
+.royalty-card {
+  position: relative;
+  border-color: rgba(255, 211, 92, 0.26);
+  background:
+    linear-gradient(150deg, rgba(255, 211, 92, 0.07), transparent 42%),
+    var(--panel);
+}
+.royalty-card:hover {
+  border-color: rgba(255, 211, 92, 0.60);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.36), 0 0 28px rgba(255, 211, 92, 0.15);
+}
+.royalty-card .feature-icon { box-shadow: 0 0 18px rgba(255, 211, 92, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.35); }
+.royalty-card h3 { color: var(--royal-gold-soft); }
+.royalty-mark {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 25px;
+  height: 25px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: linear-gradient(135deg, var(--royal-gold-soft), var(--royal-gold) 55%, #ff9de8);
+  color: var(--royal-ink);
+  box-shadow: 0 5px 14px rgba(255, 211, 92, 0.28);
+}
+.royalty-mark svg { width: 14px; height: 14px; display: block; }
+
 /* Widgets / coming soon */
 .widgets-panel {
   position: relative;
@@ -442,6 +548,7 @@ p { margin: 0; }
   .private-card, .public-card { width: 100%; transform: none; margin: 0 0 12px; }
   .public-card { width: 93%; margin-left: auto; }
   .chip-private, .chip-public { display: none; }
+  .royalty-tier { padding: 20px 14px 16px; border-radius: 22px; }
   .footer-inner { align-items: flex-start; }
 }
 @media (max-width: 520px) {
