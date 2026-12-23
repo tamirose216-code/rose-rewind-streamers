@@ -425,7 +425,7 @@ p { margin: 0; }
   color: var(--royal-ink);
   box-shadow: 0 8px 22px rgba(255, 211, 92, 0.28);
 }
-.royalty-badge svg { width: 14px; height: 14px; display: block; }
+.royalty-badge svg { width: 15px; height: 15px; display: block; color: #b0176f; }
 .royalty-heading h3 {
   background: linear-gradient(100deg, #fff4d2 0%, var(--royal-gold) 34%, #ff9de8 72%, #a9f3ff 100%);
   -webkit-background-clip: text;
@@ -448,21 +448,28 @@ p { margin: 0; }
 }
 .royalty-card .feature-icon { box-shadow: 0 0 18px rgba(255, 211, 92, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.35); }
 .royalty-card h3 { color: var(--royal-gold-soft); }
-.royalty-mark {
+.royal-rose-badge {
   position: absolute;
-  top: 15px;
-  right: 15px;
-  width: 25px;
-  height: 25px;
+  top: 14px;
+  right: 14px;
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  border-radius: 8px;
+  gap: 5px;
+  padding: 5px 9px 5px 7px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 232, 168, 0.78);
   background: linear-gradient(135deg, var(--royal-gold-soft), var(--royal-gold) 55%, #ff9de8);
   color: var(--royal-ink);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  line-height: 1;
+  white-space: nowrap;
   box-shadow: 0 5px 14px rgba(255, 211, 92, 0.28);
 }
-.royalty-mark svg { width: 14px; height: 14px; display: block; }
+.royal-rose-badge svg { width: 12px; height: 12px; display: block; color: #b0176f; }
 
 /* Widgets / coming soon */
 .widgets-panel {
