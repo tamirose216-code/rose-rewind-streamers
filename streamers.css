@@ -568,3 +568,18 @@ p { margin: 0; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+.royalty-note {
+  position: relative;
+  z-index: 1;
+  margin: 16px 0 0;
+  padding: 12px 15px;
+  border-radius: 16px;
+  border: 1px solid rgba(125, 211, 252, 0.45);
+  background: linear-gradient(135deg, rgba(30, 86, 184, 0.34), rgba(14, 58, 122, 0.26));
+  color: #dbeafe;
+  font-size: 13px;
+  line-height: 1.55;
+  font-weight: 600;
+}
+.royalty-note b { color: #9bd8ff; font-weight: 900; }
